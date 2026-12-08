@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products | Elyvra — The Divine Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-text">
+        <span class="brand-name">Elyvra</span>
+        <span class="brand-tagline">The Divine Gift</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html" class="active">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Natural Product Collection</h1>
+        <p>Small-batch, handmade skincare, lip care, and haircare crafted with Ayurvedic botanicals.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button class="filter-btn active" data-category="all">All Products</button>
+          <button class="filter-btn" data-category="lipcare">Lip Care</button>
+          <button class="filter-btn" data-category="haircare">Hair Care</button>
+          <button class="filter-btn" data-category="skincare">Skincare &amp; Soaps</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="card product-card" data-category="lipcare">
+            <div>
+              <div class="product-swatch">Strawberry Mango Butter Lipbalm</div>
+              <span class="card-tag">Lip Care</span>
+              <h3>Strawberry Mango Butter Lipbalm</h3>
+              <p>Deeply nourishing plant-based lip balm enriched with mango butter and natural strawberry essence.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">&#8377;199</span>
+              <a href="contact.html?item=Strawberry%20Mango%20Butter%20Lipbalm" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="lipcare">
+            <div>
+              <div class="product-swatch">Rose Vanilla Lipbalm</div>
+              <span class="card-tag">Lip Care</span>
+              <h3>Rose Vanilla Lipbalm</h3>
+              <p>Gentle, chemical-free hydration with soothing rose petals and warm vanilla botanicals.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">&#8377;199</span>
+              <a href="contact.html?item=Rose%20Vanilla%20Lipbalm" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="haircare">
+            <div>
+              <div class="product-swatch">Rosemary Shampoo with Aloe Vera</div>
+              <span class="card-tag">Hair Care</span>
+              <h3>Rosemary Shampoo with Aloe Vera</h3>
+              <p>Cleanses gently while strengthening roots with pure Himalayan rosemary extract and soothing aloe vera.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">&#8377;399</span>
+              <a href="contact.html?item=Rosemary%20Shampoo%20with%20Aloe%20Vera" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="haircare">
+            <div>
+              <div class="product-swatch">Rosemary Hair Oil</div>
+              <span class="card-tag">Hair Care</span>
+              <h3>Rosemary Hair Oil</h3>
+              <p>Ayurvedic botanical oil blend crafted to nourish the scalp, reduce breakage, and support natural shine.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">&#8377;399</span>
+              <a href="contact.html?item=Rosemary%20Hair%20Oil" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="skincare">
+            <div>
+              <div class="product-swatch">Elyvra Anti Aging Cream</div>
+              <span class="card-tag">Skincare</span>
+              <h3>Elyvra Anti Aging Cream</h3>
+              <p>Small-batch restorative cream formulated with natural botanicals to hydrate, firm, and brighten skin.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">&#8377;499 <span class="price-old">&#8377;799</span></span>
+              <a href="contact.html?item=Elyvra%20Anti%20Aging%20Cream" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+
+          <article class="card product-card" data-category="skincare">
+            <div>
+              <div class="product-swatch">Handcrafted Ayurvedic Soaps</div>
+              <span class="card-tag">Skincare</span>
+              <h3>Handcrafted Natural Soap Duo</h3>
+              <p>Cold-processed, plant-based bathing bars free from harsh sulfates—gentle for daily mindful rituals.</p>
+            </div>
+            <div class="product-footer">
+              <span class="product-price">B1G1 Offer</span>
+              <a href="contact.html?item=Handcrafted%20Natural%20Soap%20Duo" class="btn btn-outline btn-sm">Inquire</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Elyvra — The Divine Gift</p>
+          <p>Ayurveda-inspired natural beauty and holistic wellness brand based in Vadodara, Gujarat, founded by Divya Sharman.</p>
+        </div>
+        <div>
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Location &amp; Hours</p>
+          <ul class="footer-links">
+            <li>Vadodara, Gujarat, India</li>
+            <li>Mon – Sat: 10:00 AM – 7:30 PM</li>
+            <li>Web: elyvraluxe.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elyvra — The Divine Gift. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

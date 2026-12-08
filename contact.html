@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Inquiries | Elyvra — The Divine Gift</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-text">
+        <span class="brand-name">Elyvra</span>
+        <span class="brand-tagline">The Divine Gift</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact &amp; Product Inquiries</h1>
+        <p>Reach out for product recommendations, bulk wellness gifting, or order support in Vadodara &amp; across India.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2">
+        <div class="card">
+          <span class="card-tag">Send an Inquiry</span>
+          <h2 style="font-size: 1.65rem; margin-bottom: 18px;">Get in Touch with Elyvra</h2>
+          <form id="inquiryForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">Your Full Name *</label>
+              <input type="text" id="fullName" name="fullName" placeholder="e.g., Riya Shah" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone / WhatsApp Number *</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g., +91 98250 XXXXX" required />
+            </div>
+            <div class="form-group">
+              <label for="category">Product / Inquiry Type</label>
+              <select id="category" name="category">
+                <option value="Skincare & Anti-Aging">Skincare &amp; Anti-Aging</option>
+                <option value="Rosemary Haircare">Rosemary Haircare</option>
+                <option value="Lip Balms & Soaps">Lip Balms &amp; Natural Soaps</option>
+                <option value="Wellness Gift Hamper">Wellness Gift Hamper</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message or Order Details *</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us which products you are interested in or ask about custom wellness gift sets..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Inquiry</button>
+            <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div>
+          <div class="card" style="margin-bottom: 24px;">
+            <span class="card-tag">Brand Details</span>
+            <h3 style="margin-bottom: 12px;">Elyvra — The Divine Gift</h3>
+            <p style="margin-bottom: 10px;"><strong>Founder:</strong> Divya Sharman</p>
+            <p style="margin-bottom: 10px;"><strong>Location:</strong> Vadodara, Gujarat, India</p>
+            <p style="margin-bottom: 10px;"><strong>Hours:</strong> Monday – Saturday, 10:00 AM – 7:30 PM</p>
+            <p><strong>Official Store:</strong> elyvraluxe.com</p>
+          </div>
+
+          <div class="card">
+            <span class="card-tag">Quick Answers</span>
+            <h3 style="margin-bottom: 8px;">Frequently Asked Questions</h3>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>Are Elyvra products free from harsh chemicals?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! All products are 100% plant-based, Non-GMO, organic-certified, and handcrafted in small batches following Ayurvedic principles.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" type="button">
+                <span>Are there any current offers on orders?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes—customers can enjoy Buy 1 Get 1 Free on soaps (B1G1SOAP), 10% off with SUMMER10, and a free lip balm on orders above &#8377;1,000.
+              </div>
+            </div>
+            <div class="faq-item" style="border-bottom: none;">
+              <button class="faq-question" type="button">
+                <span>Do you offer wellness gift hampers?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="faq-answer">
+                Yes! You can combine our lip balms, rosemary haircare, anti-aging cream, and natural soaps into thoughtful self-care gift sets.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">Elyvra — The Divine Gift</p>
+          <p>Ayurveda-inspired natural beauty and holistic wellness brand based in Vadodara, Gujarat, founded by Divya Sharman.</p>
+        </div>
+        <div>
+          <p class="footer-heading">Quick Links</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Location &amp; Hours</p>
+          <ul class="footer-links">
+            <li>Vadodara, Gujarat, India</li>
+            <li>Mon – Sat: 10:00 AM – 7:30 PM</li>
+            <li>Web: elyvraluxe.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Elyvra — The Divine Gift. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
